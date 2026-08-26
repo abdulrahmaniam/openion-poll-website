@@ -29,9 +29,9 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="navbar-inner container-wide">
+    <div class="navbar-inner">
       <a href="index.html" class="navbar-logo" aria-label="OpinionPoll — Home">
-        <img src="assets/images/logo.svg" alt="" width="32" height="32">
+        <img src="assets/images/logo.svg" alt="" width="26" height="26">
         <span>OpinionPoll</span>
       </a>
       <div class="navbar-links" role="menubar">
@@ -42,9 +42,11 @@
       </div>
       <div class="navbar-actions">
         <button class="theme-toggle" aria-label="Switch to dark mode" type="button"></button>
+        <span class="navbar-divider" aria-hidden="true"></span>
+        <a href="https://app.opinionpoll.pk" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Sign In</a>
         <a href="https://app.opinionpoll.pk" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Get Started</a>
         <button class="navbar-toggle" aria-label="Open menu" aria-expanded="false" type="button">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -52,14 +54,14 @@
 
   <div class="mobile-menu" data-open="false" role="dialog" aria-label="Mobile navigation">
     <button class="mobile-menu-close" aria-label="Close menu" type="button">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
     </button>
     <a href="index.html">Home</a>
     <a href="features.html">Features</a>
     <a href="pricing.html">Pricing</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
-    <a href="https://app.opinionpoll.pk" class="btn btn-primary mt-lg" target="_blank" rel="noopener">Get Started</a>
+    <a href="https://app.opinionpoll.pk" class="btn btn-primary mt-xl w-full" target="_blank" rel="noopener">Get Started</a>
   </div>
 
   <main id="main-content">
@@ -67,9 +69,9 @@
     <section class="hero section" aria-labelledby="pricing-hero">
       <div class="container">
         <div class="hero-content">
-          <span class="chip">Pricing</span>
-          <h1 id="pricing-hero" class="display">Simple, transparent pricing</h1>
-          <p>Choose the plan that fits your team. Start free, upgrade when you need more.</p>
+          <span class="section-eyebrow">Pricing</span>
+          <h1 id="pricing-hero">Simple, transparent pricing</h1>
+          <p class="hero-description">Choose the plan that fits your team. Start free, upgrade when you need more.</p>
         </div>
       </div>
     </section>
@@ -79,61 +81,70 @@
       <div class="container">
         <div class="pricing-grid stagger">
 
-          <!-- Free / Starter -->
-          <div class="pricing-card card reveal">
-            <span class="text-xs font-semibold uppercase text-muted">Starter</span>
-            <div class="pricing-amount mt-md">
-              <span class="display" style="font-size: var(--fs-h1);">Free</span>
+          <!-- Starter -->
+          <div class="pricing-row reveal">
+            <div class="pricing-row-header">
+              <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: var(--ls-wider); color: var(--text-tertiary);">Starter</span>
+              <div style="display: flex; align-items: baseline; gap: var(--space-xs);">
+                <span style="font-size: clamp(2rem, 5vw, 2.75rem); font-weight: var(--fw-bold); line-height: 1;">Free</span>
+              </div>
+              <p style="font-size: var(--fs-small); color: var(--text-secondary); margin: 0;">For individuals exploring OpinionPoll.</p>
             </div>
-            <p class="text-sm text-muted mt-sm mb-xl">For individuals exploring OpinionPoll.</p>
-            <a href="https://app.opinionpoll.pk" class="btn btn-secondary w-full" target="_blank" rel="noopener">Get Started Free</a>
-            <hr class="divider" style="margin: var(--space-xl) 0;">
-            <ul class="pricing-features">
-              <li>Limited surveys</li>
-              <li>Basic question types</li>
-              <li>AI-assisted creation</li>
-              <li>Community support</li>
-            </ul>
+            <div class="pricing-row-features">
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Limited surveys</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Basic question types</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>AI-assisted creation</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Community support</div>
+            </div>
+            <div class="pricing-row-cta">
+              <a href="https://app.opinionpoll.pk" class="btn btn-secondary w-full" target="_blank" rel="noopener">Get Started Free</a>
+            </div>
           </div>
 
           <!-- Business -->
-          <div class="pricing-card card pricing-card-featured reveal">
-            <span class="chip chip-filled">Most Popular</span>
-            <div class="pricing-amount mt-md">
-              <span class="display" style="font-size: var(--fs-h1);">$29</span>
-              <span class="text-sm text-muted">/month</span>
+          <div class="pricing-row pricing-row-featured reveal">
+            <div class="pricing-row-header">
+              <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: var(--ls-wider); color: var(--accent);">Business</span>
+              <div style="display: flex; align-items: baseline; gap: var(--space-xs);">
+                <span style="font-size: clamp(2rem, 5vw, 2.75rem); font-weight: var(--fw-bold); line-height: 1;">$29</span>
+                <span style="font-size: var(--fs-small); color: var(--text-secondary);">/month</span>
+              </div>
+              <p style="font-size: var(--fs-small); color: var(--text-secondary); margin: 0;">For teams that need full customization and analysis.</p>
             </div>
-            <p class="text-sm text-muted mt-sm mb-xl">For teams that need full customization and analysis.</p>
-            <a href="https://app.opinionpoll.pk" class="btn btn-primary w-full" target="_blank" rel="noopener">Start Business Plan</a>
-            <hr class="divider" style="margin: var(--space-xl) 0;">
-            <ul class="pricing-features">
-              <li>Unlimited surveys</li>
-              <li>All question types</li>
-              <li>Custom branding</li>
-              <li>Logic and branching</li>
-              <li>AI-assisted analysis</li>
-              <li>Response controls</li>
-              <li>Email support</li>
-            </ul>
+            <div class="pricing-row-features">
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Unlimited surveys</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>All question types</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Custom branding</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Logic and branching</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>AI-assisted analysis</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Response controls</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Email support</div>
+            </div>
+            <div class="pricing-row-cta">
+              <a href="https://app.opinionpoll.pk" class="btn btn-primary w-full" target="_blank" rel="noopener">Start Business Plan</a>
+            </div>
           </div>
 
           <!-- Enterprise -->
-          <div class="pricing-card card reveal">
-            <span class="text-xs font-semibold uppercase text-muted">Enterprise</span>
-            <div class="pricing-amount mt-md">
-              <span class="display" style="font-size: var(--fs-h1);">Custom</span>
+          <div class="pricing-row reveal">
+            <div class="pricing-row-header">
+              <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: var(--ls-wider); color: var(--text-tertiary);">Enterprise</span>
+              <div style="display: flex; align-items: baseline; gap: var(--space-xs);">
+                <span style="font-size: clamp(2rem, 5vw, 2.75rem); font-weight: var(--fw-bold); line-height: 1;">Custom</span>
+              </div>
+              <p style="font-size: var(--fs-small); color: var(--text-secondary); margin: 0;">For organizations with specific requirements.</p>
             </div>
-            <p class="text-sm text-muted mt-sm mb-xl">For organizations with specific requirements.</p>
-            <a href="contact.html" class="btn btn-secondary w-full">Contact Sales</a>
-            <hr class="divider" style="margin: var(--space-xl) 0;">
-            <ul class="pricing-features">
-              <li>Everything in Business</li>
-              <li>API access</li>
-              <li>Webhooks</li>
-              <li>Embeds</li>
-              <li>Priority support</li>
-              <li>Custom integrations</li>
-            </ul>
+            <div class="pricing-row-features">
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Everything in Business</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>API access</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Webhooks</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Embeds</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Priority support</div>
+              <div class="pricing-row-check"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Custom integrations</div>
+            </div>
+            <div class="pricing-row-cta">
+              <a href="contact.html" class="btn btn-secondary w-full">Contact Sales</a>
+            </div>
           </div>
 
         </div>
@@ -141,10 +152,10 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section" id="faq" aria-labelledby="faq-heading" style="background-color: var(--color-card);">
+    <section class="section" id="faq" aria-labelledby="faq-heading" style="background: var(--bg-surface); border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
       <div class="container container-narrow">
         <div class="section-header">
-          <span class="chip">FAQ</span>
+          <span class="section-eyebrow">FAQ</span>
           <h2 id="faq-heading">Frequently asked questions</h2>
         </div>
 
@@ -195,15 +206,13 @@
     </section>
 
     <!-- CTA -->
-    <section class="section" aria-labelledby="pricing-cta">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <h2 id="pricing-cta">Ready to get started?</h2>
-          <p>Choose a plan and start building better surveys today.</p>
-          <div class="hero-actions">
-            <a href="https://app.opinionpoll.pk" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Get Started</a>
-            <a href="contact.html" class="btn btn-secondary btn-lg">Contact Sales</a>
-          </div>
+    <section class="cta-section" aria-labelledby="pricing-cta">
+      <div class="container" style="max-width: 640px; text-align: center;">
+        <h2 id="pricing-cta">Ready to get started?</h2>
+        <p>Choose a plan and start building better surveys today.</p>
+        <div class="hero-actions" style="justify-content: center;">
+          <a href="https://app.opinionpoll.pk" class="btn btn-primary btn-lg" target="_blank" rel="noopener">Get Started</a>
+          <a href="contact.html" class="btn btn-secondary btn-lg">Contact Sales</a>
         </div>
       </div>
     </section>
@@ -215,7 +224,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" aria-label="OpinionPoll — Home">
-            <img src="assets/images/logo.svg" alt="OpinionPoll" width="140" height="32">
+            <img src="assets/images/logo.svg" alt="OpinionPoll" width="120" height="26">
           </a>
           <p>A survey platform for teams that need better creation, customization, and AI-assisted response intelligence.</p>
         </div>
