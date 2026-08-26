@@ -29,9 +29,9 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="navbar-inner container-wide">
+    <div class="navbar-inner">
       <a href="index.html" class="navbar-logo" aria-label="OpinionPoll — Home">
-        <img src="assets/images/logo.svg" alt="" width="32" height="32">
+        <img src="assets/images/logo.svg" alt="" width="26" height="26">
         <span>OpinionPoll</span>
       </a>
       <div class="navbar-links" role="menubar">
@@ -42,9 +42,11 @@
       </div>
       <div class="navbar-actions">
         <button class="theme-toggle" aria-label="Switch to dark mode" type="button"></button>
+        <span class="navbar-divider" aria-hidden="true"></span>
+        <a href="https://app.opinionpoll.pk" class="btn btn-ghost btn-sm" target="_blank" rel="noopener">Sign In</a>
         <a href="https://app.opinionpoll.pk" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Get Started</a>
         <button class="navbar-toggle" aria-label="Open menu" aria-expanded="false" type="button">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -52,14 +54,14 @@
 
   <div class="mobile-menu" data-open="false" role="dialog" aria-label="Mobile navigation">
     <button class="mobile-menu-close" aria-label="Close menu" type="button">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
     </button>
     <a href="index.html">Home</a>
     <a href="features.html">Features</a>
     <a href="pricing.html">Pricing</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
-    <a href="https://app.opinionpoll.pk" class="btn btn-primary mt-lg" target="_blank" rel="noopener">Get Started</a>
+    <a href="https://app.opinionpoll.pk" class="btn btn-primary mt-xl w-full" target="_blank" rel="noopener">Get Started</a>
   </div>
 
   <main id="main-content">
@@ -67,16 +69,16 @@
     <section class="hero section" aria-labelledby="contact-hero">
       <div class="container">
         <div class="hero-content">
-          <span class="chip">Contact</span>
-          <h1 id="contact-hero" class="display">Get in touch</h1>
-          <p>Have a question, want to explore a partnership, or need support? We'd like to hear from you.</p>
+          <span class="section-eyebrow">Contact</span>
+          <h1 id="contact-hero">Get in touch</h1>
+          <p class="hero-description">Have a question, want to explore a partnership, or need support? We'd like to hear from you.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="contact-form" aria-labelledby="form-heading" style="padding-top: 0;">
       <div class="container container-narrow">
-        <div class="card" style="padding: var(--space-2xl);">
+        <div class="demo-block" style="padding: var(--space-2xl); border: none;">
           <h2 id="form-heading" class="sr-only">Contact form</h2>
 
           <form id="contactForm" novalidate>
@@ -127,7 +129,6 @@
               </button>
             </div>
 
-            <!-- Form States -->
             <div id="contact-success" class="form-message form-success hidden" role="status">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               <div>
@@ -155,7 +156,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" aria-label="OpinionPoll — Home">
-            <img src="assets/images/logo.svg" alt="OpinionPoll" width="140" height="32">
+            <img src="assets/images/logo.svg" alt="OpinionPoll" width="120" height="26">
           </a>
           <p>A survey platform for teams that need better creation, customization, and AI-assisted response intelligence.</p>
         </div>
