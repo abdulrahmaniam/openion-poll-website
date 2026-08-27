@@ -22,7 +22,7 @@
   <link rel="manifest" href="assets/icons/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
@@ -69,20 +69,30 @@
 
   <main id="main-content">
 
-    <section class="hero section" aria-labelledby="contact-hero">
+    <section class="hero section" aria-labelledby="contact-hero" style="padding-bottom: var(--space-3xl);">
       <div class="container">
-        <div class="hero-content">
-          <span class="section-eyebrow">Contact</span>
+        <div class="editorial-intro reveal">
           <h1 id="contact-hero">Get in touch</h1>
-          <p class="hero-description">Have a question, want to explore a partnership, or need support? We'd like to hear from you.</p>
+          <p>Have a question, want to explore a partnership, or need support? We'd like to hear from you.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="contact-form" aria-labelledby="form-heading" style="padding-top: 0;">
-      <div class="container container-narrow">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div style="max-width: 380px;">
+            <h2 id="form-heading" style="font-size: var(--fs-h2); margin-bottom: var(--space-md);">How can we help?</h2>
+            <p>Tell us what you need and we'll point you in the right direction.</p>
+            <ul class="feature-row-list mt-lg">
+              <li>General questions about OpinionPoll</li>
+              <li>Enterprise and partnership inquiries</li>
+              <li>Support for existing surveys</li>
+            </ul>
+            <p class="text-sm text-tertiary mt-2xl">We reply to most messages within one business day. Your details stay private — we never share them.</p>
+          </div>
+
         <div class="demo-block" style="padding: var(--space-2xl); border: none;">
-          <h2 id="form-heading" class="sr-only">Contact form</h2>
 
           <form id="contactForm" novalidate>
             <div class="form-row">
@@ -148,6 +158,7 @@
               </div>
             </div>
           </form>
+        </div>
         </div>
       </div>
     </section>

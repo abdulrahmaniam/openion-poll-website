@@ -55,6 +55,7 @@ body {
 
 /* ---- Typography ---- */
 h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-hero);
   font-weight: var(--fw-bold);
   line-height: var(--lh-snug);
   letter-spacing: var(--ls-tight);
@@ -75,6 +76,7 @@ h6 {
 }
 
 .display {
+  font-family: var(--font-hero);
   font-size: var(--fs-display);
   font-weight: var(--fw-bold);
   line-height: var(--lh-tight);

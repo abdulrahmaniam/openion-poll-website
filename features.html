@@ -22,7 +22,7 @@
   <link rel="manifest" href="assets/icons/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
@@ -69,51 +69,41 @@
 
   <main id="main-content">
 
+    <!-- ============================================
+         OPENER — Editorial, product-led (not eyebrow+H1)
+         ============================================ -->
     <section class="hero section" aria-labelledby="features-hero">
       <div class="container">
-        <div class="hero-content">
-          <span class="section-eyebrow">Features</span>
-          <h1 id="features-hero">Powerful tools for modern surveys</h1>
-          <p class="hero-description">Everything you need to create, customize, distribute, and analyze surveys — with AI assistance at every step.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- AI Creation -->
-    <section class="section" id="ai-creation" aria-labelledby="aic-heading" style="background: var(--bg-surface); border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
-      <div class="container">
-        <div class="two-col">
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">AI Creation</span>
-            <h2 id="aic-heading">Describe it. AI builds it.</h2>
-            <p>Tell OpinionPoll what you want to survey in plain language. The AI structures your questions, suggests appropriate types, and organizes the flow — so you go from idea to published survey faster.</p>
-            <p>You stay in control. Edit, reorder, and customize everything before publishing.</p>
+        <div class="hero-grid" style="align-items: center;">
+          <div class="hero-content reveal">
+            <h1 id="features-hero">Tools that carry a survey from idea to insight.</h1>
+            <p class="hero-description">Create with AI, customize everything, collect the way you want, and understand what the responses actually mean. The full lifecycle in one place.</p>
+            <div class="hero-actions">
+              <a href="pricing.html" class="btn btn-ink btn-lg">See Pricing</a>
+              <a href="#ai-creation" class="hero-secondary">
+                Start with creation
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
           </div>
-          <div class="two-col-visual reveal" aria-hidden="true">
-            <div class="demo-block">
-              <div class="demo-block-header">
-                <div class="demo-block-dot" style="background: var(--accent);"></div>
-                <span class="demo-block-title">survey prompt</span>
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="product-visual product-visual--wide">
+              <div class="product-visual-header">
+                <div class="hero-visual-dots"><span></span><span></span><span></span></div>
+                <span class="hero-visual-label">survey lifecycle</span>
               </div>
-              <div class="demo-block-body">
-                <div style="padding: var(--space-md); background: var(--bg-inset); border-radius: var(--radius-sm); font-size: var(--fs-small); color: var(--text-secondary); font-family: var(--font-mono);">
-                  "Customer satisfaction survey for SaaS — 5 questions about onboarding, features, support, and pricing."
-                </div>
-                <div style="display: flex; align-items: center; gap: var(--space-sm); margin: var(--space-lg) 0;">
-                  <div style="flex: 1; height: 1px; background: var(--border-default);"></div>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-                  <div style="flex: 1; height: 1px; background: var(--border-default);"></div>
+              <div class="product-visual-body" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl);">
+                <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+                  <span class="demo-label">Create</span>
+                  <div class="survey-q"><span class="survey-q-num">A</span><span class="survey-q-text">Describe in plain language</span></div>
+                  <div class="survey-q"><span class="survey-q-num">B</span><span class="survey-q-text">AI structures the questions</span></div>
+                  <div class="survey-q"><span class="survey-q-num">C</span><span class="survey-q-text">Review, edit, publish</span></div>
                 </div>
                 <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
-                  <div style="padding: var(--space-sm) var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small); display: flex; align-items: center; gap: var(--space-sm);">
-                    <span style="color: var(--accent); font-family: var(--font-mono); font-size: var(--fs-micro);">01</span> 5 structured questions
-                  </div>
-                  <div style="padding: var(--space-sm) var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small); display: flex; align-items: center; gap: var(--space-sm);">
-                    <span style="color: var(--accent); font-family: var(--font-mono); font-size: var(--fs-micro);">02</span> Appropriate question types
-                  </div>
-                  <div style="padding: var(--space-sm) var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small); display: flex; align-items: center; gap: var(--space-sm);">
-                    <span style="color: var(--accent); font-family: var(--font-mono); font-size: var(--fs-micro);">03</span> ~3 min completion time
-                  </div>
+                  <span class="demo-label">Understand</span>
+                  <div class="survey-q"><span class="survey-q-num">A</span><span class="survey-q-text">Collect responses</span></div>
+                  <div class="survey-q"><span class="survey-q-num">B</span><span class="survey-q-text">AI surfaces sentiment</span></div>
+                  <div class="survey-q"><span class="survey-q-num">C</span><span class="survey-q-text">Act on the insight</span></div>
                 </div>
               </div>
             </div>
@@ -122,22 +112,60 @@
       </div>
     </section>
 
-    <!-- Custom Branding -->
+    <!-- ============================================
+         AI CREATION — text-led editorial split
+         ============================================ -->
+    <section class="section section--tint" id="ai-creation" aria-labelledby="aic-heading">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split-copy">
+            <h2 id="aic-heading">Describe it. AI structures it.</h2>
+            <p>Tell OpinionPoll what you want to survey in plain language. The AI proposes a structured survey — fitting question types, logical flow, and a realistic completion time.</p>
+            <p>You stay in control. Every generated question is editable, reorderable, and replaceable before you publish.</p>
+          </div>
+          <div class="split-media reveal" aria-hidden="true">
+            <div class="demo-block">
+              <div class="demo-block-header">
+                <div class="demo-block-dot demo-block-dot--accent"></div>
+                <span class="demo-block-title">survey prompt</span>
+              </div>
+              <div class="demo-block-body">
+                <div class="demo-prompt" style="margin-bottom: var(--space-lg);">
+                  "Customer satisfaction survey for SaaS — 5 questions about onboarding, features, support, and pricing."
+                </div>
+                <div class="demo-arrow">
+                  <div style="flex: 1; height: 1px; background: var(--border-default);"></div>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                  <div style="flex: 1; height: 1px; background: var(--border-default);"></div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+                  <div class="demo-gen-item"><span>01</span> 5 structured questions</div>
+                  <div class="demo-gen-item"><span>02</span> Appropriate question types</div>
+                  <div class="demo-gen-item"><span>03</span> ~3 min completion time</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CUSTOM BRANDING — visual-led split
+         ============================================ -->
     <section class="section" id="branding" aria-labelledby="branding-heading">
       <div class="container">
-        <div class="two-col two-col--reverse">
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">Custom Branding</span>
+        <div class="split split--flip reveal">
+          <div class="split-copy">
             <h2 id="branding-heading">Make every survey unmistakably yours</h2>
-            <p>Apply your organization's colors, logo, and visual theme to every survey you create. Your respondents interact with your brand — not a generic form builder.</p>
+            <p>Apply your organization's colors, logo, and visual theme to every survey. Respondents interact with your brand — not a generic form builder.</p>
             <ul class="feature-row-list mt-lg">
-              <li>Custom color palettes</li>
-              <li>Logo placement</li>
+              <li>Custom color palettes and logo placement</li>
               <li>Visual themes per survey</li>
-              <li>Consistent brand experience</li>
+              <li>Flexible, branded question presentation</li>
             </ul>
           </div>
-          <div class="two-col-visual reveal" aria-hidden="true">
+          <div class="split-media reveal" aria-hidden="true">
             <div class="demo-block">
               <div class="demo-block-header">
                 <div class="demo-block-dot"></div>
@@ -146,26 +174,26 @@
               <div class="demo-block-body">
                 <div style="display: flex; gap: var(--space-md); margin-bottom: var(--space-xl);">
                   <div style="flex: 1;">
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary); display: block; margin-bottom: var(--space-xs);">Primary</span>
+                    <span class="demo-label">Primary</span>
                     <div style="height: 32px; background: var(--accent); border-radius: var(--radius-sm);"></div>
                   </div>
                   <div style="flex: 1;">
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary); display: block; margin-bottom: var(--space-xs);">Secondary</span>
+                    <span class="demo-label">Secondary</span>
                     <div style="height: 32px; background: var(--navy); border-radius: var(--radius-sm);"></div>
                   </div>
                   <div style="flex: 1;">
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary); display: block; margin-bottom: var(--space-xs);">Background</span>
+                    <span class="demo-label">Background</span>
                     <div style="height: 32px; background: var(--bg-inset); border: 1px solid var(--border-default); border-radius: var(--radius-sm);"></div>
                   </div>
                 </div>
                 <div style="padding: var(--space-lg); border: 2px solid var(--accent); border-radius: var(--radius-sm);">
                   <div style="font-size: var(--fs-small); font-weight: var(--fw-semibold); margin-bottom: var(--space-sm);">Rate your experience</div>
                   <div style="display: flex; gap: var(--space-xs);">
-                    <div style="width: 32px; height: 32px; border: 1px solid var(--border-default); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; font-size: var(--fs-micro); color: var(--text-tertiary);">1</div>
-                    <div style="width: 32px; height: 32px; border: 1px solid var(--border-default); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; font-size: var(--fs-micro); color: var(--text-tertiary);">2</div>
-                    <div style="width: 32px; height: 32px; border: 1px solid var(--border-default); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; font-size: var(--fs-micro); color: var(--text-tertiary);">3</div>
-                    <div style="width: 32px; height: 32px; border: 2px solid var(--accent); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; font-size: var(--fs-micro); color: var(--accent); background: var(--accent-subtle);">4</div>
-                    <div style="width: 32px; height: 32px; border: 1px solid var(--border-default); border-radius: var(--radius-xs); display: flex; align-items: center; justify-content: center; font-size: var(--fs-micro); color: var(--text-tertiary);">5</div>
+                    <div class="brand-scale">1</div>
+                    <div class="brand-scale">2</div>
+                    <div class="brand-scale">3</div>
+                    <div class="brand-scale brand-scale--selected">4</div>
+                    <div class="brand-scale">5</div>
                   </div>
                 </div>
               </div>
@@ -175,109 +203,46 @@
       </div>
     </section>
 
-    <!-- Question Types -->
-    <section class="section" id="question-types" aria-labelledby="qt-heading" style="background: var(--bg-surface); border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <!-- ============================================
+         QUESTION TYPES + LOGIC — compact grid band
+         ============================================ -->
+    <section class="section section--tint" aria-labelledby="qt-heading">
       <div class="container">
-        <div class="two-col">
-          <div class="two-col-visual reveal" aria-hidden="true">
-            <div class="demo-block">
-              <div class="demo-block-header">
-                <div class="demo-block-dot"></div>
-                <span class="demo-block-title">question types</span>
-              </div>
-              <div class="demo-block-body">
-                <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">SHORT TEXT</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">What is your name?</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">PARAGRAPH</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">Tell us about your experience.</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">MULTIPLE</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">Which plan are you on?</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">CHECKBOX</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">Select all that apply.</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">RATING</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">Rate your satisfaction (1-5).</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-xl); background: var(--bg-inset); border-radius: var(--radius-sm); border: 1px solid var(--border-default);">
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--accent); font-weight: var(--fw-semibold); min-width: 70px;">DROPDOWN</span>
-                    <span style="font-size: var(--fs-small); color: var(--text-secondary);">Choose your region.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">Question Types</span>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl) var(--space-4xl);" class="reveal">
+          <div>
             <h2 id="qt-heading">The right format for every question</h2>
-            <p>Choose from a variety of question types to collect exactly the data you need. Short text, paragraphs, multiple choice, checkboxes, dropdowns, and ratings — each designed for a specific kind of response.</p>
-            <p>Mix and match types within a single survey to keep respondents engaged and data structured.</p>
+            <p>Short text, paragraphs, multiple choice, checkboxes, dropdowns, and ratings — each designed for a specific kind of response. Mix and match within one survey to keep respondents engaged and data structured.</p>
+            <ul class="feature-row-list mt-lg">
+              <li>Short text and paragraph responses</li>
+              <li>Multiple choice, checkbox, dropdown</li>
+              <li>Rating and NPS-style scales</li>
+            </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Logic & Branching -->
-    <section class="section" id="logic" aria-labelledby="logic-heading">
-      <div class="container">
-        <div class="two-col two-col--reverse">
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">Logic & Branching</span>
+          <div>
             <h2 id="logic-heading">Smarter surveys through conditional flow</h2>
-            <p>Not every respondent should see every question. Set up conditional paths so people only see what's relevant to them.</p>
+            <p>Not every respondent should see every question. Set up conditional paths so people only see what's relevant to them — shorter, more relevant experiences.</p>
             <ul class="feature-row-list mt-lg">
               <li>Conditional logic based on previous answers</li>
               <li>Skip logic for irrelevant questions</li>
               <li>Dynamic survey paths</li>
-              <li>Shorter, more relevant experiences</li>
             </ul>
-          </div>
-          <div class="two-col-visual reveal" aria-hidden="true">
-            <div class="demo-block">
-              <div class="demo-block-header">
-                <div class="demo-block-dot"></div>
-                <span class="demo-block-title">logic flow</span>
-              </div>
-              <div class="demo-block-body">
-                <div style="padding: var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small); margin-bottom: var(--space-md);">
-                  <span style="font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--accent);">Q1</span> Are you a customer?
-                </div>
-                <div style="display: flex; gap: var(--space-lg); padding-left: var(--space-xl);">
-                  <div style="flex: 1; position: relative;">
-                    <div style="position: absolute; left: -16px; top: -8px; width: 1px; height: 20px; background: var(--border-default);"></div>
-                    <span style="font-size: var(--fs-micro); font-weight: var(--fw-semibold); color: var(--accent); display: block; margin-bottom: var(--space-sm);">Yes</span>
-                    <div style="padding: var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small);">
-                      <span style="font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--accent);">Q2</span> How long?
-                    </div>
-                  </div>
-                  <div style="flex: 1; position: relative;">
-                    <div style="position: absolute; left: -16px; top: -8px; width: 1px; height: 20px; background: var(--border-default);"></div>
-                    <span style="font-size: var(--fs-micro); font-weight: var(--fw-semibold); color: var(--text-tertiary); display: block; margin-bottom: var(--space-sm);">No</span>
-                    <div style="padding: var(--space-md); background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-sm); font-size: var(--fs-small);">
-                      <span style="font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--accent);">Q3</span> Interested?
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Response Collection -->
-    <section class="section" id="response-collection" aria-labelledby="rc-heading" style="background: var(--bg-surface); border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <!-- ============================================
+         RESPONSE COLLECTION — visual-led split
+         ============================================ -->
+    <section class="section" id="response-collection" aria-labelledby="rc-heading">
       <div class="container">
-        <div class="two-col">
-          <div class="two-col-visual reveal" aria-hidden="true">
+        <div class="split reveal">
+          <div class="split-copy">
+            <h2 id="rc-heading">Control how responses are gathered</h2>
+            <p>Choose the collection mode that fits your needs. Collect anonymously for unbiased feedback, require email for follow-ups, or limit to one response per person for accountability.</p>
+            <p>Every mode is designed to respect respondent privacy while giving you the data structure you need.</p>
+          </div>
+          <div class="split-media reveal" aria-hidden="true">
             <div class="demo-block">
               <div class="demo-block-header">
                 <div class="demo-block-dot"></div>
@@ -285,81 +250,75 @@
               </div>
               <div class="demo-block-body">
                 <div style="display: flex; flex-direction: column; gap: var(--space-md);">
-                  <div style="display: flex; align-items: flex-start; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  <div class="mode-row">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                     <div>
-                      <span style="font-weight: var(--fw-semibold); font-size: var(--fs-small); display: block;">Anonymous</span>
-                      <span style="font-size: var(--fs-small); color: var(--text-secondary);">No identifying information collected</span>
+                      <span class="mode-title">Anonymous</span>
+                      <span class="mode-sub">No identifying information collected</span>
                     </div>
                   </div>
-                  <div style="display: flex; align-items: flex-start; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <div class="mode-row">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                     <div>
-                      <span style="font-weight: var(--fw-semibold); font-size: var(--fs-small); display: block;">Email Collection</span>
-                      <span style="font-size: var(--fs-small); color: var(--text-secondary);">Optional or required email field</span>
+                      <span class="mode-title">Email Collection</span>
+                      <span class="mode-sub">Optional or required email field</span>
                     </div>
                   </div>
-                  <div style="display: flex; align-items: flex-start; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; margin-top: 2px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  <div class="mode-row">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                     <div>
-                      <span style="font-weight: var(--fw-semibold); font-size: var(--fs-small); display: block;">One Response Limit</span>
-                      <span style="font-size: var(--fs-small); color: var(--text-secondary);">Restrict to one submission per person</span>
+                      <span class="mode-title">One Response Limit</span>
+                      <span class="mode-sub">Restrict to one submission per person</span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">Response Collection</span>
-            <h2 id="rc-heading">Control how responses are gathered</h2>
-            <p>Choose the collection mode that fits your needs. Collect anonymously for unbiased feedback, require email for follow-ups, or limit to one response per person for accountability.</p>
-            <p>Every mode is designed to respect respondent privacy while giving you the data structure you need.</p>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- AI Analysis -->
-    <section class="section" id="ai-analysis" aria-labelledby="aian-heading">
+    <!-- ============================================
+         AI ANALYSIS — visual-led split, tinted
+         ============================================ -->
+    <section class="section section--tint" id="ai-analysis" aria-labelledby="aian-heading">
       <div class="container">
-        <div class="two-col two-col--reverse">
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">AI Analysis</span>
+        <div class="split split--flip reveal">
+          <div class="split-copy">
             <h2 id="aian-heading">Understand what responses actually mean</h2>
-            <p>Go beyond raw numbers. OpinionPoll's AI analyzes response patterns, identifies sentiment trends, categorizes open-ended feedback, and generates summaries that help you act on the data.</p>
+            <p>Go beyond raw numbers. AI analyzes response patterns, identifies sentiment trends, categorizes open-ended feedback, and generates summaries that help you act on the data.</p>
             <ul class="feature-row-list mt-lg">
               <li>Sentiment analysis on text responses</li>
-              <li>Automatic categorization</li>
-              <li>Trend identification across responses</li>
-              <li>AI-generated summaries</li>
+              <li>Automatic categorization and trend identification</li>
+              <li>AI-generated, actionable summaries</li>
             </ul>
           </div>
-          <div class="two-col-visual reveal" aria-hidden="true">
+          <div class="split-media reveal" aria-hidden="true">
             <div class="demo-block">
               <div class="demo-block-header">
-                <div class="demo-block-dot" style="background: var(--accent);"></div>
+                <div class="demo-block-dot demo-block-dot--accent"></div>
                 <span class="demo-block-title">ai analysis</span>
               </div>
               <div class="demo-block-body">
                 <div style="margin-bottom: var(--space-lg);">
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-sm);">
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary);">Sentiment</span>
-                    <span style="font-size: var(--fs-micro); font-family: var(--font-mono); color: var(--text-tertiary);">n=847</span>
+                    <span class="demo-label">Sentiment</span>
+                    <span class="demo-label">n=847</span>
                   </div>
                   <div style="display: flex; gap: 2px; height: 6px; border-radius: var(--radius-full); overflow: hidden;">
                     <div style="flex: 72; background: var(--accent);"></div>
                     <div style="flex: 18; background: var(--border-strong);"></div>
-                    <div style="flex: 10; background: #F87171;"></div>
+                    <div style="flex: 10; background: var(--danger);"></div>
                   </div>
                   <div style="display: flex; gap: var(--space-lg); margin-top: var(--space-sm);">
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary);">Positive 72%</span>
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary);">Neutral 18%</span>
-                    <span style="font-size: var(--fs-micro); color: var(--text-tertiary);">Negative 10%</span>
+                    <span class="demo-label">Positive 72%</span>
+                    <span class="demo-label">Neutral 18%</span>
+                    <span class="demo-label">Negative 10%</span>
                   </div>
                 </div>
                 <div style="padding: var(--space-md); background: var(--bg-inset); border: 1px solid var(--border-default); border-radius: var(--radius-sm);">
-                  <span style="font-size: var(--fs-micro); font-weight: var(--fw-semibold); text-transform: uppercase; letter-spacing: var(--ls-wider); color: var(--text-tertiary); display: block; margin-bottom: var(--space-sm);">AI Summary</span>
+                  <span class="demo-label">AI Summary</span>
                   <p style="font-size: var(--fs-small); color: var(--text-secondary); margin: 0; line-height: var(--lh-relaxed);">"Respondents generally praise the onboarding experience. Pricing is the most common area for improvement. Support satisfaction is high."</p>
                 </div>
               </div>
@@ -369,15 +328,16 @@
       </div>
     </section>
 
-    <!-- Integrations -->
-    <section class="section" id="integrations" aria-labelledby="int-heading" style="background: var(--bg-surface); border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <!-- ============================================
+         INTEGRATIONS + SECURITY — compact band
+         ============================================ -->
+    <section class="section" id="platform" aria-labelledby="platform-heading">
       <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Integrations</span>
-          <h2 id="int-heading">Connect OpinionPoll to your workflow</h2>
-          <p>Use the API, webhooks, and embeds to integrate survey data into the tools your team already uses.</p>
+        <div class="section-header reveal">
+          <h2 id="platform-heading">Built to fit your workflow — and protect your data.</h2>
+          <p>Connect survey data to the tools you already use, over an infrastructure designed around trust.</p>
         </div>
-        <div class="values-grid" style="max-width: 900px; margin: 0 auto;">
+        <div class="values-grid reveal" style="max-width: 900px; margin: 0 auto;">
           <div class="value-item reveal">
             <h3>API</h3>
             <p>Programmatic access to create, distribute, and retrieve survey data.</p>
@@ -390,43 +350,9 @@
             <h3>Embeds</h3>
             <p>Embed surveys directly into your website or application.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Security & Privacy -->
-    <section class="section" id="security" aria-labelledby="sec-heading">
-      <div class="container">
-        <div class="two-col">
-          <div class="two-col-content reveal">
-            <span class="section-eyebrow">Security & Privacy</span>
-            <h2 id="sec-heading">Your data, protected by design</h2>
-            <p>OpinionPoll is built with a privacy-conscious architecture. Response data is stored securely, access is controlled through role-based permissions, and anonymous collection modes ensure respondent privacy.</p>
-            <p>We believe trustworthy surveys start with trustworthy infrastructure.</p>
-          </div>
-          <div class="two-col-visual reveal" aria-hidden="true">
-            <div class="demo-block">
-              <div class="demo-block-header">
-                <div class="demo-block-dot"></div>
-                <span class="demo-block-title">security</span>
-              </div>
-              <div class="demo-block-body">
-                <div style="display: flex; flex-direction: column; gap: var(--space-md);">
-                  <div style="display: flex; align-items: center; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold);">Encrypted at rest</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-                    <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold);">RLS-protected database</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: var(--space-md);">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                    <span style="font-size: var(--fs-small); font-weight: var(--fw-semibold);">Anonymous collection modes</span>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="value-item reveal">
+            <h3>Security & Privacy</h3>
+            <p>Encrypted at rest, RLS-protected storage, and anonymous collection modes by default.</p>
           </div>
         </div>
       </div>
@@ -438,7 +364,7 @@
         <h2 id="features-cta">Ready to explore OpinionPoll?</h2>
         <p>Start building surveys with AI assistance, full customization, and intelligent analysis.</p>
         <div class="hero-actions" style="justify-content: center;">
-          <a href="https://app.opinionpoll.pk" class="btn btn-primary btn-lg" onclick="alert('Coming Soon! OpinionPoll is currently free for all users. Pricing will be introduced later, but everyone who registers before then will keep free access.'); return false;">Get Started</a>
+          <a href="https://app.opinionpoll.pk" class="btn btn-ink btn-lg" onclick="alert('Coming Soon! OpinionPoll is currently free for all users. Pricing will be introduced later, but everyone who registers before then will keep free access.'); return false;">Get Started</a>
           <a href="pricing.html" class="btn btn-secondary btn-lg">View Pricing</a>
         </div>
       </div>

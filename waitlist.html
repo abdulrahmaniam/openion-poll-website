@@ -22,7 +22,7 @@
   <link rel="manifest" href="assets/icons/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
@@ -69,20 +69,30 @@
 
   <main id="main-content">
 
-    <section class="hero section" aria-labelledby="waitlist-hero">
+    <section class="hero section" aria-labelledby="waitlist-hero" style="padding-bottom: var(--space-3xl);">
       <div class="container">
-        <div class="hero-content">
-          <span class="section-eyebrow">Early Access</span>
-          <h1 id="waitlist-hero">Join the waitlist</h1>
-          <p class="hero-description">Get early access to OpinionPoll — AI-assisted survey creation, full customization, and intelligent response analysis.</p>
+        <div class="editorial-intro reveal">
+          <h1 id="waitlist-hero">Be first to build better surveys.</h1>
+          <p>Join the waitlist for early access to OpinionPoll — AI-assisted creation, full customization, and response intelligence.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="waitlist-form" aria-labelledby="wl-form-heading" style="padding-top: 0;">
-      <div class="container container-narrow">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div style="max-width: 380px;">
+            <h2 id="wl-form-heading" style="font-size: var(--fs-h2); margin-bottom: var(--space-md);">What's OpinionPoll?</h2>
+            <p>A survey platform that helps you describe a survey, publish it in minutes, and understand the responses — with full control throughout.</p>
+            <p class="font-semibold mt-2xl" style="color: var(--text-primary);">What happens next</p>
+            <ol class="waitlist-steps">
+              <li>We email you when early access opens.</li>
+              <li>You start building with AI assistance.</li>
+              <li>No spam, no sharing your information.</li>
+            </ol>
+          </div>
+
         <div class="demo-block" style="padding: var(--space-2xl); border: none;">
-          <h2 id="wl-form-heading" class="sr-only">Waitlist signup form</h2>
 
           <form id="waitlistForm" novalidate>
             <div class="form-group mb-lg">
@@ -132,6 +142,7 @@
               </div>
             </div>
           </form>
+        </div>
         </div>
       </div>
     </section>
